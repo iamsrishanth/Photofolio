@@ -37,10 +37,10 @@ export function EditorialImage({
   fill = true,
   fetchPriority,
   loading,
-  quality = 75,
+  quality = 70,
 }: EditorialImageProps) {
   const [hasError, setHasError] = useState(false);
-  const effectiveFetchPriority = fetchPriority ?? (priority ? 'high' : 'auto');
+  const effectiveFetchPriority = fetchPriority ?? (priority ? 'high' : 'low');
   const effectiveLoading = loading ?? (priority ? 'eager' : 'lazy');
 
   return (

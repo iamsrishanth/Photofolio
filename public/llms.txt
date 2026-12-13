@@ -1,0 +1,10 @@
+# Light of Love
+
+> Interactive wedding and celebration photography studio by Light of Love (@light_of_love__) documenting stories across Hyderabad and beyond.
+
+## Sections
+- [Cover](https://lol.weblaze.in/#top): Studio introduction and signature frames.
+- [Portfolio](https://lol.weblaze.in/#portfolio): Curated 23-frame gallery covering Christian weddings, couple shoots, Haldi celebrations, bridal portraits, and saree ceremonies.
+- [Monographs](https://lol.weblaze.in/#monographs): Couple stories with narrative details and technical credits.
+- [Atelier Ethos](https://lol.weblaze.in/#ethos): Photographic philosophy, camera systems (Nikon Z 7 II, Sony Alpha), and editorial standards.
+- [Commission](https://lol.weblaze.in/#commission): Event coverage packages, pricing tiers, and contact inquiry.
